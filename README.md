@@ -1,6 +1,6 @@
 <div align="center">
 
-# valorant_rehash
+# VALORANT Settings Applier
 
 **VALORANT Settings Applier: copy your settings from one Riot account to another on the same Windows PC.**
 
@@ -8,7 +8,7 @@
 ![CustomTkinter](https://img.shields.io/badge/GUI-CustomTkinter-1F6AA5)
 ![Windows](https://img.shields.io/badge/platform-Windows-0078D6?logo=windows&logoColor=white)
 ![PyInstaller](https://img.shields.io/badge/build-PyInstaller-4B8BBE)
-![CI](https://github.com/JJ082605/valorant_rehash/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/JJ082605/VALORANT-Settings-Applier/actions/workflows/ci.yml/badge.svg)
 
 </div>
 
@@ -102,7 +102,7 @@ The `.exe` is written to `dist/`. CI runs the tests on Windows and Ubuntu (Pytho
 ## 📁 Project layout
 
 ```
-valorant_rehash/
+VALORANT-Settings-Applier/
 ├── src/valo_settings/
 │   ├── __main__.py         # entry point (python -m valo_settings)
 │   ├── app.py              # CustomTkinter window: Capture / Apply / Restore
